@@ -1,0 +1,272 @@
+{
+  "app_name": "FaceHandVision Studio",
+  "backbone": "efficientnet_b0",
+  "img_size": 160,
+  "landmark_dim": 91,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "default_cnn_weight": 0.55,
+  "default_landmark_weight": 0.45,
+  "default_ema_alpha": 0.45,
+  "facehand_params": 5821904,
+  "landmark_mlp_params": 356547,
+  "facehand_onnx_mb": 22.19,
+  "landmark_onnx_mb": 1.37,
+  "onnx_latency_ms": {
+    "facehand_net": 3.36,
+    "landmark_mlp": 0.035
+  },
+  "expressions": [
+    {
+      "idx": 0,
+      "key": "angry",
+      "zh": "愤怒",
+      "en": "Angry",
+      "emoji": "😠",
+      "color_hex": "#ef4444",
+      "valence": "消极情绪"
+    },
+    {
+      "idx": 1,
+      "key": "disgust",
+      "zh": "厌恶",
+      "en": "Disgust",
+      "emoji": "🤢",
+      "color_hex": "#84cc16",
+      "valence": "消极情绪"
+    },
+    {
+      "idx": 2,
+      "key": "fear",
+      "zh": "恐惧",
+      "en": "Fear",
+      "emoji": "😨",
+      "color_hex": "#a855f7",
+      "valence": "消极情绪"
+    },
+    {
+      "idx": 3,
+      "key": "happy",
+      "zh": "开心",
+      "en": "Happy",
+      "emoji": "😊",
+      "color_hex": "#22c55e",
+      "valence": "积极情绪"
+    },
+    {
+      "idx": 4,
+      "key": "sad",
+      "zh": "悲伤",
+      "en": "Sad",
+      "emoji": "😢",
+      "color_hex": "#3b82f6",
+      "valence": "消极情绪"
+    },
+    {
+      "idx": 5,
+      "key": "surprise",
+      "zh": "惊讶",
+      "en": "Surprise",
+      "emoji": "😲",
+      "color_hex": "#f59e0b",
+      "valence": "唤醒/中性"
+    },
+    {
+      "idx": 6,
+      "key": "neutral",
+      "zh": "平静",
+      "en": "Neutral",
+      "emoji": "😐",
+      "color_hex": "#94a3b8",
+      "valence": "中性情绪"
+    }
+  ],
+  "gestures": [
+    {
+      "idx": 0,
+      "key": "fist",
+      "zh": "握拳",
+      "en": "Fist",
+      "emoji": "✊",
+      "color_hex": "#ef4444",
+      "valence": ""
+    },
+    {
+      "idx": 1,
+      "key": "palm",
+      "zh": "张掌/停止",
+      "en": "Palm / Stop",
+      "emoji": "🖐️",
+      "color_hex": "#06b6d4",
+      "valence": ""
+    },
+    {
+      "idx": 2,
+      "key": "peace",
+      "zh": "比耶/剪刀手",
+      "en": "Peace / Victory",
+      "emoji": "✌️",
+      "color_hex": "#22c55e",
+      "valence": ""
+    },
+    {
+      "idx": 3,
+      "key": "like",
+      "zh": "点赞",
+      "en": "Thumbs Up",
+      "emoji": "👍",
+      "color_hex": "#10b981",
+      "valence": ""
+    },
+    {
+      "idx": 4,
+      "key": "dislike",
+      "zh": "倒赞",
+      "en": "Thumbs Down",
+      "emoji": "👎",
+      "color_hex": "#f97316",
+      "valence": ""
+    },
+    {
+      "idx": 5,
+      "key": "ok",
+      "zh": "OK手势",
+      "en": "OK Sign",
+      "emoji": "👌",
+      "color_hex": "#eab308",
+      "valence": ""
+    },
+    {
+      "idx": 6,
+      "key": "one",
+      "zh": "数字一",
+      "en": "One",
+      "emoji": "☝️",
+      "color_hex": "#38bdf8",
+      "valence": ""
+    },
+    {
+      "idx": 7,
+      "key": "three",
+      "zh": "数字三",
+      "en": "Three",
+      "emoji": "🤟",
+      "color_hex": "#a855f7",
+      "valence": ""
+    },
+    {
+      "idx": 8,
+      "key": "four",
+      "zh": "数字四",
+      "en": "Four",
+      "emoji": "🖖",
+      "color_hex": "#ec4899",
+      "valence": ""
+    },
+    {
+      "idx": 9,
+      "key": "rock",
+      "zh": "摇滚",
+      "en": "Rock",
+      "emoji": "🤘",
+      "color_hex": "#f43f5e",
+      "valence": ""
+    },
+    {
+      "idx": 10,
+      "key": "call",
+      "zh": "打电话",
+      "en": "Call Me",
+      "emoji": "🤙",
+      "color_hex": "#14b8a6",
+      "valence": ""
+    },
+    {
+      "idx": 11,
+      "key": "mute",
+      "zh": "嘘/静音",
+      "en": "Mute",
+      "emoji": "🤫",
+      "color_hex": "#8b5cf6",
+      "valence": ""
+    },
+    {
+      "idx": 12,
+      "key": "no_gesture",
+      "zh": "自然手/无手势",
+      "en": "No Gesture",
+      "emoji": "🤚",
+      "color_hex": "#64748b",
+      "valence": ""
+    }
+  ],
+  "metrics": {
+    "backbone": "efficientnet_b0",
+    "facehand_params": 5821904,
+    "landmark_mlp_params": 356547,
+    "best_epoch": 6,
+    "training_duration_min": 87.16,
+    "expression_test": {
+      "dataset": "RAF-DB official test",
+      "n_samples": 3068,
+      "accuracy": 0.8178,
+      "macro_f1": 0.7343,
+      "per_class_f1": {
+        "angry": 0.6951,
+        "disgust": 0.5396,
+        "fear": 0.5882,
+        "happy": 0.925,
+        "sad": 0.776,
+        "surprise": 0.8277,
+        "neutral": 0.7884
+      }
+    },
+    "gesture_test": {
+      "dataset": "HaGRID-30k user-disjoint test",
+      "n_samples": 2644,
+      "cnn_only_accuracy": 0.9864,
+      "cnn_only_macro_f1": 0.9867,
+      "landmark_detected_samples": 1960,
+      "landmark_only_accuracy": 0.9383,
+      "landmark_only_macro_f1": 0.9348,
+      "fusion_weights": {
+        "cnn": 0.55,
+        "landmark": 0.45
+      },
+      "fused_accuracy": 0.9883,
+      "fused_macro_f1": 0.9883,
+      "fusion_gain_pp": 0.19,
+      "per_class_f1": {
+        "fist": 0.9846,
+        "palm": 0.9934,
+        "peace": 0.9793,
+        "like": 0.9883,
+        "dislike": 1.0,
+        "ok": 0.9898,
+        "one": 0.9803,
+        "three": 0.9854,
+        "four": 0.9845,
+        "rock": 0.9888,
+        "call": 0.987,
+        "mute": 0.9922,
+        "no_gesture": 0.9936
+      }
+    },
+    "onnx_latency_ms": {
+      "facehand_net": 3.36,
+      "landmark_mlp": 0.035
+    },
+    "onnx_parity_max_diff": {
+      "facehand_net": 1.633167266845703e-05,
+      "landmark_mlp": 6.556510925292969e-07
+    }
+  }
+}

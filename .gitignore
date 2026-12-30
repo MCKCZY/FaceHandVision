@@ -1,0 +1,38 @@
+# Python / bytecode / packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local virtual environments & isolated caches
+env/
+.venv/
+venv/
+cache/
+
+# Raw/processed datasets & downloaded third-party assets
+data/raw/
+data/processed/
+data/assets/
+
+# Heavy PyTorch training checkpoints (keep lightweight ONNX models in models/exported/ and reports in models/training_runs/)
+models/checkpoints/
+
+# Build outputs & release archives (keep .spec, .bat, requirements_win_runtime.txt)
+packaging/build/
+packaging/dist/
+packaging/windows/dist/
+packaging/windows/*.zip
+
+# Runtime outputs & machine-local desktop entry
+outputs/
+FaceHandVision.desktop

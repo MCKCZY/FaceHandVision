@@ -1,0 +1,61 @@
+{
+  "backbone": "efficientnet_b0",
+  "facehand_params": 5821904,
+  "landmark_mlp_params": 356547,
+  "best_epoch": 6,
+  "training_duration_min": 87.16,
+  "expression_test": {
+    "dataset": "RAF-DB official test",
+    "n_samples": 3068,
+    "accuracy": 0.8178,
+    "macro_f1": 0.7343,
+    "per_class_f1": {
+      "angry": 0.6951,
+      "disgust": 0.5396,
+      "fear": 0.5882,
+      "happy": 0.925,
+      "sad": 0.776,
+      "surprise": 0.8277,
+      "neutral": 0.7884
+    }
+  },
+  "gesture_test": {
+    "dataset": "HaGRID-30k user-disjoint test",
+    "n_samples": 2644,
+    "cnn_only_accuracy": 0.9864,
+    "cnn_only_macro_f1": 0.9867,
+    "landmark_detected_samples": 1960,
+    "landmark_only_accuracy": 0.9383,
+    "landmark_only_macro_f1": 0.9348,
+    "fusion_weights": {
+      "cnn": 0.55,
+      "landmark": 0.45
+    },
+    "fused_accuracy": 0.9883,
+    "fused_macro_f1": 0.9883,
+    "fusion_gain_pp": 0.19,
+    "per_class_f1": {
+      "fist": 0.9846,
+      "palm": 0.9934,
+      "peace": 0.9793,
+      "like": 0.9883,
+      "dislike": 1.0,
+      "ok": 0.9898,
+      "one": 0.9803,
+      "three": 0.9854,
+      "four": 0.9845,
+      "rock": 0.9888,
+      "call": 0.987,
+      "mute": 0.9922,
+      "no_gesture": 0.9936
+    }
+  },
+  "onnx_latency_ms": {
+    "facehand_net": 3.36,
+    "landmark_mlp": 0.035
+  },
+  "onnx_parity_max_diff": {
+    "facehand_net": 1.633167266845703e-05,
+    "landmark_mlp": 6.556510925292969e-07
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "collected_at_utc": "2026-12-30T01:21:08.684444+00:00",
+  "total_unique": 635,
+  "source_counts": {
+    "GitHub": 288,
+    "arXiv": 205,
+    "HuggingFace Model": 66,
+    "HuggingFace Dataset": 76
+  },
+  "theme_counts": {
+    "cv_gui_deployment": 56,
+    "facial_expression": 270,
+    "hand_gesture": 184,
+    "lightweight_backbone_edge": 58,
+    "multitask_affective": 20,
+    "xai_visualization_realtime": 47
+  },
+  "theme_labels_zh": {
+    "facial_expression": "人脸表情识别 (FER)",
+    "hand_gesture": "手势与手部关键点识别",
+    "multitask_affective": "多任务视觉与情感计算融合",
+    "lightweight_backbone_edge": "轻量化骨干网络与边缘推理",
+    "xai_visualization_realtime": "可解释性可视化 (Grad-CAM / XAI)",
+    "cv_gui_deployment": "实时摄像头交互、GUI 与桌面封装"
+  },
+  "year_counts": {
+    "2017": 1,
+    "2018": 5,
+    "2019": 6,
+    "2020": 12,
+    "2021": 22,
+    "2022": 55,
+    "2023": 57,
+    "2024": 81,
+    "2025": 128,
+    "2026": 268
+  },
+  "top_github": [
+    {
+      "title": "utkuozbulak/pytorch-cnn-visualizations",
+      "stars": 8237,
+      "url": "https://github.com/utkuozbulak/pytorch-cnn-visualizations",
+      "theme": "xai_visualization_realtime",
+      "year": 2025,
+      "language": "Python",
+      "summary": "Pytorch implementation of convolutional neural network visualization techniques"
+    },
+    {
+      "title": "WuJie1010/Facial-Expression-Recognition.Pytorch",
+      "stars": 1976,
+      "url": "https://github.com/WuJie1010/Facial-Expression-Recognition.Pytorch",
+      "theme": "facial_expression",
+      "year": 2021,
+      "language": "Python",
+      "summary": "A CNN based pytorch implementation on facial expression recognition (FER2013 and CK+), achieving 73.112% (state-of-the-art) in FER2013 and 94.64% in CK+ dataset"
+    },
+    {
+      "title": "hukenovs/hagrid",
+      "stars": 1114,
+      "url": "https://github.com/hukenovs/hagrid",
+      "theme": "hand_gesture",
+      "year": 2026,
+      "language": "Python",
+      "summary": "HAnd Gesture Recognition Image Dataset"
+    },
+    {
+      "title": "kazuto1011/grad-cam-pytorch",
+      "stars": 804,
+      "url": "https://github.com/kazuto1011/grad-cam-pytorch",
+      "theme": "xai_visualization_realtime",
+      "year": 2020,
+      "language": "Python",
+      "summary": "PyTorch re-implementation of Grad-CAM (+ vanilla/guided backpropagation, deconvnet, and occlusion sensitivity maps)"
+    },
+    {
+      "title": "Kazuhito00/hand-gesture-recognition-using-mediapipe",
+      "stars": 782,
+      "url": "https://github.com/Kazuhito00/hand-gesture-recognition-using-mediapipe",
+      "theme": "hand_gesture",
+      "year": 2023,
+      "language": "Jupyter Notebook",
+      "summary": "MediaPipe(Python版)を用いて手の姿勢推定を行い、検出したキーポイントを用いて、簡易なMLPでハンドサインとフィンガージェスチャーを認識するサンプルプログラムです。（Estimate hand pose using MediaPipe(Python version). This is a sample program that recognizes hand signs and finger gestures with a simple MLP using the detected key points.）"
+    },
+    {
+      "title": "phamquiluan/ResidualMaskingNetwork",
+      "stars": 520,
+      "url": "https://github.com/phamquiluan/ResidualMaskingNetwork",
+      "theme": "facial_expression",
+      "year": 2026,
+      "language": "Python",
+      "summary": "ICPR 2020: Facial Expression Recognition using Residual Masking Network"
+    },
+    {
+      "title": "RylanBot/awesome-hands-control",
+      "stars": 353,
+      "url": "https://github.com/RylanBot/awesome-hands-control",
+      "theme": "hand_gesture",
+      "year": 2026,
+      "language": "TypeScript",
+      "summary": "👋 Gesture recognition for software control — 手势识别操控程序"
+    },
+    {
+      "title": "kinivi/tello-gesture-control",
+      "stars": 345,
+      "url": "https://github.com/kinivi/tello-gesture-control",
+      "theme": "hand_gesture",
+      "year": 2023,
+      "language": "Python",
+      "summary": "Control  DJI Tello 🛸 using hand gesture recognition on drone`s camera video-stream. Feel free to contribute!"
+    },
+    {
+      "title": "hexiang10/facial-expression-recognition",
+      "stars": 334,
+      "url": "https://github.com/hexiang10/facial-expression-recognition",
+      "theme": "facial_expression",
+      "year": 2023,
+      "language": "Jupyter Notebook",
+      "summary": "利用Pytorch设计完成的基于卷积神经网络实现的面部表情识别项目 —— A facial expression recognition project based on convolution neural network designed by Pytorch 【Plus版本】：https://github.com/hexiang10/face-recognition-plus"
+    },
+    {
+      "title": "omarsayed7/Deep-Emotion",
+      "stars": 286,
+      "url": "https://github.com/omarsayed7/Deep-Emotion",
+      "theme": "facial_expression",
+      "year": 2024,
+      "language": "Python",
+      "summary": "Facial Expression Recognition Using Attentional Convolutional Network, Pytorch implementation"
+    },
+    {
+      "title": "ashutosh1919/explainable-cnn",
+      "stars": 234,
+      "url": "https://github.com/ashutosh1919/explainable-cnn",
+      "theme": "xai_visualization_realtime",
+      "year": 2023,
+      "language": "Python",
+      "summary": "📦 PyTorch based visualization package for generating layer-wise explanations for CNNs."
+    },
+    {
+      "title": "amineHorseman/facial-expression-recognition-svm",
+      "stars": 177,
+      "url": "https://github.com/amineHorseman/facial-expression-recognition-svm",
+      "theme": "facial_expression",
+      "year": 2018,
+      "language": "Python",
+      "summary": "Training SVM classifier to recognize people expressions (emotions) on Fer2013 dataset"
+    },
+    {
+      "title": "gitshanks/fer2013",
+      "stars": 173,
+      "url": "https://github.com/gitshanks/fer2013",
+      "theme": "facial_expression",
+      "year": 2021,
+      "language": "Python",
+      "summary": "Facial Emotion Recognition on FER2013 Dataset Using a Convolutional Neural Network"
+    },
+    {
+      "title": "lxq1000/SwinFace",
+      "stars": 145,
+      "url": "https://github.com/lxq1000/SwinFace",
+      "theme": "facial_expression",
+      "year": 2025,
+      "language": "Python",
+      "summary": "Official Pytorch Implementation of the paper, \"SwinFace: A Multi-task Transformer for Face Recognition, Facial Expression Recognition, Age Estimation and Face Attribute Estimation\""
+    },
+    {
+      "title": "Berry-Wu/Visualization",
+      "stars": 142,
+      "url": "https://github.com/Berry-Wu/Visualization",
+      "theme": "xai_visualization_realtime",
+      "year": 2023,
+      "language": "Python",
+      "summary": "visualization：filter、feature map、attention map、image-mask、grad-cam、human keypoint、guided-backpro"
+    },
+    {
+      "title": "kaushikjadhav01/Deep-Surveillance-Monitor-Facial-Emotion-Age-Gender-Recognition-System",
+      "stars": 136,
+      "url": "https://github.com/kaushikjadhav01/Deep-Surveillance-Monitor-Facial-Emotion-Age-Gender-Recognition-System",
+      "theme": "cv_gui_deployment",
+      "year": 2024,
+      "language": "Jupyter Notebook",
+      "summary": "Computer Vision module for detecting emotion, age and gender of a person in any given image, video or real time webcam. A custom VGG16 model was developed and trained on open source facial datasets downloaded from Kaggle and IMDB. OpenCV,dlib & keras were used to aid facial detection and video processing. The final system can detect the emotion, age and gender of people in any given image, video o"
+    },
+    {
+      "title": "Lum1104/MER-Factory",
+      "stars": 120,
+      "url": "https://github.com/Lum1104/MER-Factory",
+      "theme": "multitask_affective",
+      "year": 2026,
+      "language": "Python",
+      "summary": "🚀 Pre-process, annotate, evaluate, and train your Affect Computing (e.g., Multimodal Emotion Recognition, Sentiment Analysis) datasets ALL within MER-Factory! (LangGraph Based Agent Workflow)"
+    },
+    {
+      "title": "usef-kh/fer",
+      "stars": 111,
+      "url": "https://github.com/usef-kh/fer",
+      "theme": "facial_expression",
+      "year": 2023,
+      "language": "Jupyter Notebook",
+      "summary": "Code for the paper \"Facial Emotion Recognition: State of the Art Performance on FER2013\""
+    },
+    {
+      "title": "LetheSec/Fer2013-Facial-Emotion-Recognition-Pytorch",
+      "stars": 106,
+      "url": "https://github.com/LetheSec/Fer2013-Facial-Emotion-Recognition-Pytorch",
+      "theme": "facial_expression",
+      "year": 2024,
+      "language": "Python",
+      "summary": "This method achieves SOTA single model accuracy of 73.70 % on FER2013 without using extra training data."
+    },
+    {
+      "title": "donydchen/FMPN-FER",
+      "stars": 100,
+      "url": "https://github.com/donydchen/FMPN-FER",
+      "theme": "facial_expression",
+      "year": 2020,
+      "language": "Python",
+      "summary": "😁[VCIP'19 Oral] Official PyTorch Implementation of Facial Motion Prior Networks for Facial Expression Recognition"
+    }
+  ],
+  "top_hf_datasets": [
+    {
+      "title": "simplyyousef/American-Sign-Language-Dataset",
+      "downloads": 39280,
+      "likes": 0,
+      "url": "https://huggingface.co/datasets/simplyyousef/American-Sign-Language-Dataset",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "zh19990906/hagrid-subset",
+      "downloads": 27573,
+      "likes": 0,
+      "url": "https://huggingface.co/datasets/zh19990906/hagrid-subset",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "ntsrigaud/hagrid-subset",
+      "downloads": 21660,
+      "likes": 3,
+      "url": "https://huggingface.co/datasets/ntsrigaud/hagrid-subset",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "schwein69/hagrid-subset",
+      "downloads": 21208,
+      "likes": 2,
+      "url": "https://huggingface.co/datasets/schwein69/hagrid-subset",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "FatimahEmadEldin/karsl-502-arabic-sign-language-v2",
+      "downloads": 10799,
+      "likes": 1,
+      "url": "https://huggingface.co/datasets/FatimahEmadEldin/karsl-502-arabic-sign-language-v2",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "silentone0725/Indian_Sign_Language_Data.gov_Rencoded",
+      "downloads": 10433,
+      "likes": 2,
+      "url": "https://huggingface.co/datasets/silentone0725/Indian_Sign_Language_Data.gov_Rencoded",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "cj-mills/hagrid-sample-30k-384p",
+      "downloads": 9340,
+      "likes": 3,
+      "url": "https://huggingface.co/datasets/cj-mills/hagrid-sample-30k-384p",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "s17660101713/hagrid-subset",
+      "downloads": 9305,
+      "likes": 0,
+      "url": "https://huggingface.co/datasets/s17660101713/hagrid-subset",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "LibreYOLO/hand-gestures-jps7z",
+      "downloads": 7266,
+      "likes": 0,
+      "url": "https://huggingface.co/datasets/LibreYOLO/hand-gestures-jps7z",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "LaurenGurgiolo/9_Facial_Expressions",
+      "downloads": 7105,
+      "likes": 1,
+      "url": "https://huggingface.co/datasets/LaurenGurgiolo/9_Facial_Expressions",
+      "theme": "facial_expression"
+    },
+    {
+      "title": "Voxel51/American-Sign-Language-MNIST",
+      "downloads": 5955,
+      "likes": 4,
+      "url": "https://huggingface.co/datasets/Voxel51/American-Sign-Language-MNIST",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "Huseakhm/hagrid-subset",
+      "downloads": 5401,
+      "likes": 0,
+      "url": "https://huggingface.co/datasets/Huseakhm/hagrid-subset",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "travis-moore/egocentric-xr-hand-gestures",
+      "downloads": 4950,
+      "likes": 0,
+      "url": "https://huggingface.co/datasets/travis-moore/egocentric-xr-hand-gestures",
+      "theme": "hand_gesture"
+    },
+    {
+      "title": "LaurenGurgiolo/Micro_Facial_Expressions",
+      "downloads": 4324,
+      "likes": 6,
+      "url": "https://huggingface.co/datasets/LaurenGurgiolo/Micro_Facial_Expressions",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "cj-mills/hagrid-sample-500k-384p",
+      "downloads": 3425,
+      "likes": 0,
+      "url": "https://huggingface.co/datasets/cj-mills/hagrid-sample-500k-384p",
+      "theme": "hand_gesture"
+    }
+  ],
+  "top_hf_models": [
+    {
+      "title": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
+      "downloads": 10470159,
+      "likes": 22,
+      "url": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/efficientnetv2_rw_s.ra2_in1k",
+      "downloads": 2677398,
+      "likes": 22,
+      "url": "https://huggingface.co/timm/efficientnetv2_rw_s.ra2_in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/efficientnetv2_rw_m.agc_in1k",
+      "downloads": 1340012,
+      "likes": 2,
+      "url": "https://huggingface.co/timm/efficientnetv2_rw_m.agc_in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/efficientnet_b0.ra_in1k",
+      "downloads": 669094,
+      "likes": 11,
+      "url": "https://huggingface.co/timm/efficientnet_b0.ra_in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/efficientnet_b3.ra2_in1k",
+      "downloads": 568606,
+      "likes": 7,
+      "url": "https://huggingface.co/timm/efficientnet_b3.ra2_in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/tf_efficientnetv2_s.in21k",
+      "downloads": 340414,
+      "likes": 6,
+      "url": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/mobilenetv3_large_100.ra_in1k",
+      "downloads": 154059,
+      "likes": 40,
+      "url": "https://huggingface.co/timm/mobilenetv3_large_100.ra_in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "xbgoose/hubert-large-speech-emotion-recognition-russian-dusha-finetuned",
+      "downloads": 153979,
+      "likes": 19,
+      "url": "https://huggingface.co/xbgoose/hubert-large-speech-emotion-recognition-russian-dusha-finetuned",
+      "theme": "facial_expression"
+    },
+    {
+      "title": "timm/tf_mobilenetv3_large_minimal_100.in1k",
+      "downloads": 131620,
+      "likes": 0,
+      "url": "https://huggingface.co/timm/tf_mobilenetv3_large_minimal_100.in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/mobilenetv3_small_100.lamb_in1k",
+      "downloads": 93609,
+      "likes": 72,
+      "url": "https://huggingface.co/timm/mobilenetv3_small_100.lamb_in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/tf_mobilenetv3_small_minimal_100.in1k",
+      "downloads": 77837,
+      "likes": 0,
+      "url": "https://huggingface.co/timm/tf_mobilenetv3_small_minimal_100.in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/mobilenetv3_small_050.lamb_in1k",
+      "downloads": 46912,
+      "likes": 0,
+      "url": "https://huggingface.co/timm/mobilenetv3_small_050.lamb_in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/tf_efficientnetv2_b0.in1k",
+      "downloads": 46210,
+      "likes": 2,
+      "url": "https://huggingface.co/timm/tf_efficientnetv2_b0.in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "timm/tf_efficientnet_b0.ns_jft_in1k",
+      "downloads": 45337,
+      "likes": 3,
+      "url": "https://huggingface.co/timm/tf_efficientnet_b0.ns_jft_in1k",
+      "theme": "lightweight_backbone_edge"
+    },
+    {
+      "title": "dima806/facial_emotions_image_detection",
+      "downloads": 37296,
+      "likes": 129,
+      "url": "https://huggingface.co/dima806/facial_emotions_image_detection",
+      "theme": "facial_expression"
+    }
+  ],
+  "recent_arxiv": [
+    {
+      "title": "AU-MambaFER: Anatomically Grounded Prototypes with Mamba Temporal Modeling for Imbalanced Dynamic Facial Expression Recognition",
+      "authors": "Theophilus Ezra Nugroho Pandin, Yi-Zeng Hsieh",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.20571",
+      "theme": "facial_expression",
+      "summary": "Dynamic facial expression recognition (DFER) in the wild faces two problems. Most models learn class representations from labels alone and ignore how facial muscles produce expressions. In addition, minority classes such as Disgust and Fear are rare in training data and are often missed. In this paper, we propose AU-MambaFER, a DFER framework that anchors emotion prototypes in the Action Units (AUs) of the Facial Action Coding System (FACS) and m"
+    },
+    {
+      "title": "VI-DFER: A Vietnamese audio-visual dataset for dynamic facial expression recognition with soft labels",
+      "authors": "Cong Khanh Nguyen, Vu Nhat Minh Pham, Minh Tuan Le, Van Thong Huynh",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.23063",
+      "theme": "facial_expression",
+      "summary": "Audio-visual emotion benchmarks are mostly in English or Chinese. To cover Vietnamese, we present the Vietnamese Dynamic Facial Expression Recognition dataset (VI-DFER): 13,532 in-the-wild speech clips (11.0 hours) from 881 YouTube channels. Each clip has a main face track, scene audio, and a transcript. For every clip, two multimodal large language models and three face, voice, and action-unit models score seven emotion classes. Native speakers "
+    },
+    {
+      "title": "RACR: Risk-Aware Critique and Revision of Soft Labels for Dynamic Facial Expression Recognition",
+      "authors": "Bo Jiang, Quan Yuan, Wanru Song, Feng Liu",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.07072",
+      "theme": "facial_expression",
+      "summary": "Dynamic Facial Expression Recognition (DFER) is inherently challenged by ambiguous facial expressions, for which conventional hard labels fail to capture the underlying emotional uncertainty. Soft labels provide a more expressive representation of such ambiguity, yet their manual annotation is costly, while fully automated annotation with Multi-modal Large Language Models (MLLMs) may compromise label reliability. To address these challenges, we p"
+    },
+    {
+      "title": "SoftFER: Rethinking Facial Expression Recognition from a Human-Inspired Perspective",
+      "authors": "Mohammad Mehdi Hosseini, Nader Lobandi, Mohammad H. Mahoor",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.04568",
+      "theme": "facial_expression",
+      "summary": "Facial Expression Recognition (FER) is commonly formulated as a single-label classification problem, even though facial expressions often convey several plausible emotions simultaneously. This formulation discards information about competing emotions that may better reflect how people perceive facial expressions. We introduce SoftFER, a human-inspired FER framework that uses the multi-emotion soft-labels of AffectNet+ without replacing the conven"
+    },
+    {
+      "title": "Pick, Don't Push: Emotion-Preserving Face Augmentation via Pre-Generation Noise Selection",
+      "authors": "Haonan Zhang, Hao Yan, Yue Xia, Bowei Wang, Wenzhong Tang",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.36943",
+      "theme": "facial_expression",
+      "summary": "Rare emotions and subtle expression variations are difficult to collect at scale. Emotion-preserving face augmentation generates multiple emotion-consistent, high-quality, and visually distinct faces from one source image. We find that a frozen conditional generator already produces candidates highly similar to the source emotion representation, and that the effectiveness of a noise vector depends mainly on its interaction with the source. These "
+    },
+    {
+      "title": "Separating Module Gain From Transport Plan Contribution in Audio-Visual Dynamic Facial Expression Recognition",
+      "authors": "Vu Nhat Minh Pham, Cong Khanh Nguyen, Minh Tuan Le, Van Thong Huynh",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.28120",
+      "theme": "facial_expression",
+      "summary": "A cross-modal routing module can improve over its backbone while its transport plan accounts for no demonstrable part of that improvement. In ABVnet with DFEW, Sinkhorn cross-modal routing (SCR) exceeds the retrained baseline by 0.87 unweighted average recall (UAR) points, a resolved difference, yet sits 0.17 points above an individually trained, parameter-matched pooled variant, an unresolved difference that establishes no equivalence; under the"
+    },
+    {
+      "title": "Input-Space versus Feature-Level Conditioning for Robust Facial Expression Recognition",
+      "authors": "Weihang Yuan",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.19754",
+      "theme": "facial_expression",
+      "summary": "Facial expression recognition (FER) degrades sharply when illumination, exposure or resolution departs from the training distribution. Two remedies dominate practice: enriching the input signal, or conditioning intermediate features on an estimated image quality. The two are rarely compared under matched backbones, training budgets and condition annotations, and their cost is seldom reported. We present a controlled comparison on RAF-DB. Input-sp"
+    },
+    {
+      "title": "Personalized Affective Perception via Continual Learning in Human-Agent Negotiation",
+      "authors": "Mehmet Onur Keskin, Berk Buzcu, Nikhil Churamani, Reyhan Aydogan, Hatice Gunes et al.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.14247",
+      "theme": "facial_expression",
+      "summary": "Self-interested intelligent agents that negotiate with humans should interpret nonverbal expressions and adapt their behavior accordingly. However, generic facial-affect models degrade across individuals and contexts, creating a generalization gap. We introduce an affect-adaptive negotiation strategy that incorporates Continual Learning with Imagination for Facial Expression Recognition (CLIFER) to personalize valence-arousal perception in real t"
+    },
+    {
+      "title": "Aggregation-Induced Calibration Failure in Sum-Based Label Expansion for Multi-Label Facial Expression Recognition: A Diagnostic Study",
+      "authors": "Weihang Yuan",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.11843",
+      "theme": "facial_expression",
+      "summary": "Label-space expansion - predicting a larger joint space and summing back to the original labels - is a natural design for multi-label facial expression recognition, but its failure modes have not been characterised. We evaluate Condition-Aware Label Expansion (CALE) on a self-built dataset (30,240 training images, 3,460 multi-label test images), on seven backbones, and on the public RAF-DB and RAF-ML benchmarks. The central finding is that the ag"
+    },
+    {
+      "title": "A Privacy-Aware Deep Learning Benchmark for Facial Emotion Recognition",
+      "authors": "Larissa Palhares, Maria Machado, Hudson Bruno, Raphael Ramos, Andrew Vale et al.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.10097",
+      "theme": "facial_expression",
+      "summary": "Facial Expression Recognition (FER) traditionally relies on raw RGB images, introducing privacy risks, sensitivity to illumination variations, and susceptibility to identity-confounding visual shortcuts. As an alternative, this work proposes a lightweight, privacy-aware pipeline using exclusively geometric representations-facial landmarks (478 points) and blendshapes (52 coefficients, ARKit standard)-eliminating persistent raw video storage. Six "
+    },
+    {
+      "title": "TADP: Dual-Branch Temporally Adaptive Differential Privacy for Expression-Aware Video Anonymization",
+      "authors": "Feng Xu, Xun Li, Lars Petersson, Yulei Sui, David Ahmedt-Aristizabal et al.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.41642",
+      "theme": "facial_expression",
+      "summary": "We present TADP, a temporally adaptive differential privacy (DP) framework for inference-time privacy-preserving video generation under fixed-length clip-replacement adjacency. TADP uses a dual-branch design to extract identity and expression representations, clips and privatizes both branches with temporally adaptive Gaussian mechanisms whose noise scales depend only on preceding privatized releases within the same clip and are bounded below by "
+    },
+    {
+      "title": "STAR-FER: Adaptive Selective Restoration for Edge-Based Low-Resolution Facial Expression Recognition",
+      "authors": "ZhongYang Wu, ZhenFeng Gan, Di Zhao, XiaoJun Zhu, HouDe Liu",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.41310",
+      "theme": "facial_expression",
+      "summary": "Variable interaction distances continuously degrade facial resolution in edge-based affective interaction, making low-resolution facial expression recognition (FER) difficult under limited computation. Full-face image or feature restoration incurs substantial overhead, whereas lightweight recognition pipelines may miss local cues that remain discriminative after degradation. We propose STAR-FER, a scale-and-task-adaptive selective restoration fra"
+    },
+    {
+      "title": "GM-GReFEL: Geometry-Guided Spatiotemporal State-Space Learning for Robust Dynamic Facial Expression Recognition",
+      "authors": "Yudhistira Arditya Pratama, Yi-Zeng Hsieh",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.31140",
+      "theme": "facial_expression",
+      "summary": "Recognizing facial expressions in unconstrained video suffers from two coupled problems: self-attention grows quadratically in cost with clip length, and crowdsourced labels are noisy. We present GM-GReFEL, a spatiotemporal state-space network with a geometry-aware decision stage. Its Modulated GroupMamba backbone replaces a spatiotemporal Vision Transformer. Six channel groups are scanned separately, four over the frame plane and two over time, "
+    },
+    {
+      "title": "Faces or Models? Where the Age Gap in Facial Expression Recognition Comes From",
+      "authors": "Jessica Wang",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.00045",
+      "theme": "facial_expression",
+      "summary": "Facial expression recognition (FER) systems are increasingly used in elder care, yet their accuracy on older faces is rarely measured. This study evaluated five open-source FER models on the FACES database, which holds 2,052 posed photographs of 171 adults aged 19 to 80. The models cross three architectures (ResNet-18, POSTER++ and QCS) with two training datasets (RAF-DB and AffectNet). All models lost accuracy on older faces by 11.7 to 15.2 perc"
+    },
+    {
+      "title": "SeetaPsych v1.0: An Open-source Computer Vision Toolkit for Behavior-based Psychological Measurement",
+      "authors": "Jiabei Zeng, Chiqin Li, Kaizhou Li, Fei Chang, Yong Li et al.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.19719",
+      "theme": "facial_expression",
+      "summary": "Automated visual analysis opens new avenues for behavior--based psychological measurement. Nevertheless, existing technological modules are typically scattered across task specific systems with heterogeneous interfaces and disparate deployment requirements. In this work, we present SeetaPsych v1.0, an open source, unified and extensible computer vision toolkit designed to extract psychologically relevant signals from facial images and/or face bas"
+    },
+    {
+      "title": "Predicting Human Disagreement for Calibrated Dynamic Facial Expression Recognition",
+      "authors": "Yiming Wang, Frederick W. B. Li, Jingyun Wang",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.17130",
+      "theme": "facial_expression",
+      "summary": "Dynamic facial expression recognition (DFER) benchmarks such as DFEW provide multiple annotator votes per clip, yet most models collapse them to a majority label and cannot represent human disagreement at inference time. We propose a disagreement-aware DFER framework that trains directly on the raw annotator count vector using a Dirichlet-Multinomial likelihood. Unlike mean-only soft-label objectives, the proposed likelihood provides scale-sensit"
+    },
+    {
+      "title": "A Comprehensive Review of Multimodal Facial State Analysis: Tasks, Methods, and Resources",
+      "authors": "Xuri Ge, Tianshuo Zhang, Ruihan Li, Hui Ye, Kaiwen Zheng et al.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.13255",
+      "theme": "facial_expression",
+      "summary": "Facial state analysis plays a crucial role in understanding human expressions, psychological modeling, and human computer interaction. Traditional unimodal vision-based methods are often limited by environmental sensitivity and weak interpretability. Multimodal facial state analysis addresses these issues by integrating complementary cues from visual, audio, textual, physiological, and other related modalities. This survey emphasizes two key aspe"
+    },
+    {
+      "title": "Evaluating the Impact of Gender on Facial Expression Recognition",
+      "authors": "Abdul-Qadir Mohammed, Mustafa Atay",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2612.15560",
+      "theme": "facial_expression",
+      "summary": "Facial expression recognition (FER) is a critical technology with applications in healthcare, security, and media. However, variations in facial images and biased datasets, particularly concerning gender, often lead to inconsistent predictions. This research evaluates the impact of gender on FER using five deep learning models: Sequential, ResNet-50, DenseNet, MobileNetV2, and InceptionV3. These models were trained and tested on male-only, female"
+    },
+    {
+      "title": "SRE-FER: Regional residual evidence learning for mitigating local evidence dilution in fine-grained facial expression recognition",
+      "authors": "Jiaye Song, Ruochen Zhang, Yuliang Wang, Jiaqi Wu",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.08702",
+      "theme": "facial_expression",
+      "summary": "Fine-grained facial expression recognition (FER) hinges on capturing subtle muscular cues that distinguish adjacent emotions. Yet capturing these cues presents a dilemma. Detector-based methods depend on fragile landmark pipelines, whereas we find that directly transferring foundation models such as DINOv3 under conventional global readouts can cause local evidence dilution: early global aggregation washes out sparse muscular signals and leaves p"
+    },
+    {
+      "title": "Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition",
+      "authors": "Masoumeh Sharafi, Muhammad Osama Zeeshan, Soufiane Belharbi, Alessandro Lameiras Koerich, Marco Pedersoli et al.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2608.06467",
+      "theme": "facial_expression",
+      "summary": "Facial expression recognition (FER) in videos is challenging because models must identify subtle, temporally evolving affective states that vary across individuals. Although vision-language models provide transferable visual-semantic representations, models trained on subject-independent data often degrade under subject-specific distribution shifts at inference time. Existing test-time adaptation (TTA) methods commonly update model parameters dur"
+    },
+    {
+      "title": "AUCH-Net: Action Unit-Based Consistency-Aware Hypergraph Network for Cross-Domain Few-Shot Facial Expression Recognition",
+      "authors": "Xinhan Qiu, Yan Yan, Rui Zhu, Si Chen, Hanzi Wang",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2607.21004",
+      "theme": "facial_expression",
+      "summary": "Recently, cross-domain few-shot facial expression recognition (CF-FER) has received considerable attention. However, the performance of existing CF-FER methods is still unsatisfactory due to inferior transferable feature learning under large domain discrepancy and limited target samples. Fortunately, the action units (AUs), which indicate the movements of different facial muscles, provide consistent conceptual semantics for describing expressions"
+    },
+    {
+      "title": "Enhancing Facial Expression Recognition in Head-Mounted Displays with Synthetic Data",
+      "authors": "Jianing Deng, Qiang Zhou, Jingtong Hu",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2607.04490",
+      "theme": "facial_expression",
+      "summary": "Facial expression recognition (FER) is crucial for social interaction in mixed reality environments that employ head-mounted displays (HMD). However, collecting FER data from head-mounted cameras (HMC) is challenging due to privacy concerns and the diversity of HMD platforms. Moreover, existing FER datasets are not directly applicable due to the unique perspectives of HMCs. The lack of sufficient data hinders the development of neural network-bas"
+    },
+    {
+      "title": "Reweighting Framewise Attention in Video Transformers for Facial Expression Understanding",
+      "authors": "Seongro Yoon, Donghyeon Cho, Jinsun Park, François Brémond",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.30611",
+      "theme": "facial_expression",
+      "summary": "Understanding facial expressions in videos requires modeling subtle and localized facial dynamics under unconstrained conditions. Although recent Vision Transformer (ViT)-based video models have shown strong performance through large-scale self-supervised pretraining, their attention mechanisms often emphasize dominant global motions and coarse temporal dynamics, limiting sensitivity to fine-grained facial variations. To address this limitation, "
+    },
+    {
+      "title": "Interpretable Uncertainty Routing Separating Emotion Ambiguity from Distribution Shift in Facial Expression Recognition",
+      "authors": "Keito Inoshita, Takato Ueno",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.22725",
+      "theme": "facial_expression",
+      "summary": "Facial expression recognition (FER) is inherently ambiguous: human annotators frequently disagree, and models deployed in real environments face distribution shift. Crucially, these two conditions demand different downstream actions, as ambiguous in-distribution faces should be reported with their ambiguity whereas out-of-distribution inputs should be rejected. However, a single uncertainty score conflates the two. In this study, uncertainty deco"
+    },
+    {
+      "title": "Chehre: An Emoji-Prompted Dataset to Explore Perceptual Flexibility in Video Language Models",
+      "authors": "Bita Azari, Zoe Stanley, Avneet Batra, Poorvi Bhatia, Hali Kil et al.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.21657",
+      "theme": "facial_expression",
+      "summary": "Do people perceive the same facial expression in the same way? Should we expect vision models to be flexible in how they perceive facial expressions? Facial expressions are nonverbal social signals used in human interaction, but facial expression recognition datasets often focus on a single deterministic annotation per sample. We introduce Chehre, an emoji-prompted video dataset with a wide range of dynamic facial expressions for exploring percep"
+    }
+  ]
+}

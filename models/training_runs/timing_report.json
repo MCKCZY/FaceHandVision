@@ -1,0 +1,57 @@
+{
+  "target_facehand_minutes": 86.0,
+  "prior_elapsed_min": 11.1,
+  "resumed_session_min": 76.06,
+  "total_duration_sec": 5229.4,
+  "total_duration_min": 87.16,
+  "total_duration_hours": 1.453,
+  "facehand_net": {
+    "start_utc": "2026-12-30T01:51:59.423243+00:00",
+    "end_utc": "2026-12-30T03:06:48.700123+00:00",
+    "prior_elapsed_min": 11.1,
+    "resumed_session_min": 74.82,
+    "duration_sec": 5155.3,
+    "duration_min": 85.92,
+    "total_epochs": 8,
+    "pair_steps_per_epoch": 308,
+    "avg_epoch_sec": 628.9,
+    "params": 5821904,
+    "cpu_config": {
+      "threads": 8,
+      "use_bf16": true,
+      "sec_per_pair_step": 1.454,
+      "skipped_benchmark": true
+    },
+    "best_val": {
+      "epoch": 6,
+      "combined_score": 0.8783191419553225,
+      "val_expr": {
+        "loss": 0.6587003451983997,
+        "acc": 0.8071700162954916,
+        "macro_f1": 0.736493583362985
+      },
+      "val_gest": {
+        "loss": 0.22879219977005086,
+        "acc": 0.9846221441124781,
+        "macro_f1": 0.9849908240503349
+      },
+      "used_ema": true
+    }
+  },
+  "landmark_mlp": {
+    "start_utc": "2026-12-30T03:06:48.706803+00:00",
+    "end_utc": "2026-12-30T03:08:02.833355+00:00",
+    "duration_sec": 74.1,
+    "duration_min": 1.24,
+    "epochs": 120,
+    "train_samples": 14300,
+    "val_samples": 1638,
+    "params": 356547,
+    "best_val": {
+      "epoch": 22,
+      "val_acc": 0.9554334554334555,
+      "val_f1": 0.9526813572248348,
+      "score": 0.9540574063291452
+    }
+  }
+}

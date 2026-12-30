@@ -1,0 +1,22 @@
+# CPU-only PyTorch installed separately via:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+timm
+onnx
+onnxscript
+onnxruntime
+opencv-python-headless
+mediapipe
+PySide6
+pyinstaller
+datasets
+pyarrow
+huggingface-hub
+scikit-learn
+matplotlib
+seaborn
+Pillow
+tqdm
+requests
+scipy
+numpy
+pandas
